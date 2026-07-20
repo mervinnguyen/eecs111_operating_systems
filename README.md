@@ -60,4 +60,4 @@ cd project2 && make clean
 
 ## License
 
-Coursework repository. No separate license has been provided.
+This project is licensed under the MIT License. See [MIT_LICENSE.txt](MIT_LICENSE.txt) for details.
