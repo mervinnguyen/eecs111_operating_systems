@@ -60,4 +60,4 @@ cd project2 && make clean
 
 ## License
 
-This project is licensed under the MIT License. See [MIT_LICENSE.txt](MIT_LICENSE.txt) for details.
+This project is licensed under the MIT License. See [LICENSE/MIT_LICENSE.txt](LICENSE/MIT_LICENSE.txt) for details.
